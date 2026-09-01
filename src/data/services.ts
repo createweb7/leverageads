@@ -1621,6 +1621,7 @@ export const services: ServicePage[] = [
         alt: "Challani Jewellery Mart bus back-panel advertisement",
         badgeLabel: "Transit Advertising",
         badgeIcon: "media",
+        badgePosition: "top-right",
       },
       {
         src: "/portfolio/media-planning/13-challani-hoarding-billboard.webp",
