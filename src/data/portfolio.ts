@@ -25,6 +25,11 @@ export const portfolioCategories: PortfolioCategory[] = [
   { slug: "magazine", name: "Magazine" },
   { slug: "packaging", name: "Packaging" },
   { slug: "products", name: "Products" },
+  { slug: "branding", name: "Branding" },
+  { slug: "btl", name: "BTL" },
+  { slug: "at-work", name: "At Work" },
+  { slug: "healthcare", name: "Health Care" },
+  { slug: "photography", name: "Photography" },
 ];
 
 export const portfolioItems: PortfolioItem[] = [

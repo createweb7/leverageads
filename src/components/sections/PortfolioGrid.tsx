@@ -21,6 +21,10 @@ export function PortfolioGrid({ items: portfolioItems }: { items: PortfolioItem[
   const filtered =
     active === "all" ? portfolioItems : portfolioItems.filter((item) => item.categorySlug === active);
 
+  const nonEmptyCategories = portfolioCategories.filter((cat) =>
+    portfolioItems.some((item) => item.categorySlug === cat.slug),
+  );
+
   const close = useCallback(() => setActiveIndex(null), []);
   const showPrev = useCallback(
     () => setActiveIndex((i) => (i === null ? null : (i - 1 + filtered.length) % filtered.length)),
@@ -59,7 +63,7 @@ export function PortfolioGrid({ items: portfolioItems }: { items: PortfolioItem[
         >
           All Work
         </button>
-        {portfolioCategories.map((cat) => (
+        {nonEmptyCategories.map((cat) => (
           <button
             key={cat.slug}
             type="button"
