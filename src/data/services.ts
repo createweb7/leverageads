@@ -1612,14 +1612,14 @@ export const services: ServicePage[] = [
       },
       {
         src: "/portfolio/media-planning/11-pachai-mazhai-van-branding.webp",
-        alt: "Singapore Silks festival promotion van branding",
+        alt: "Challani Jewellery Mart newspaper press advertisement",
         badgeLabel: "100+ · Brands Reached",
         badgeVariant: "dark",
       },
       {
         src: "/portfolio/media-planning/12-challani-bus-back-panel.webp",
-        alt: "Challani Jewellery Mart bus back-panel advertisement",
-        badgeLabel: "Transit Advertising",
+        alt: "Broadcast and digital media planning across TV and screens",
+        badgeLabel: "Broadcast & Digital Media",
         badgeIcon: "media",
         badgePosition: "top-right",
       },
