@@ -23,7 +23,6 @@ export const portfolioCategories: PortfolioCategory[] = [
   { slug: "textile-fashion", name: "Textile & Fashion" },
   { slug: "website", name: "Website" },
   { slug: "magazine", name: "Magazine" },
-  { slug: "cinema", name: "Cinema" },
   { slug: "packaging", name: "Packaging" },
   { slug: "products", name: "Products" },
 ];
@@ -150,14 +149,6 @@ export const portfolioItems: PortfolioItem[] = [
   { src: "/portfolio/magazine/05.webp", alt: "RT magazine cover feature", categorySlug: "magazine", width: 923, height: 1306 },
   { src: "/portfolio/magazine/06.webp", alt: "RT magazine travel feature cover", categorySlug: "magazine", width: 922, height: 1314 },
   { src: "/portfolio/magazine/07.webp", alt: "RT magazine food feature cover", categorySlug: "magazine", width: 923, height: 1306 },
-
-  // cinema
-  { src: "/portfolio/cinema/01.webp", alt: "Tamil film release campaign creative", categorySlug: "cinema", width: 983, height: 737 },
-  { src: "/portfolio/cinema/02.webp", alt: "Tamil film release campaign creative", categorySlug: "cinema", width: 983, height: 737 },
-  { src: "/portfolio/cinema/03.webp", alt: "Tamil film release campaign creative", categorySlug: "cinema", width: 972, height: 729 },
-  { src: "/portfolio/cinema/04.webp", alt: "Tamil film release campaign creative", categorySlug: "cinema", width: 973, height: 730 },
-  { src: "/portfolio/cinema/05.webp", alt: "Tamil film release campaign creative", categorySlug: "cinema", width: 967, height: 726 },
-  { src: "/portfolio/cinema/06.webp", alt: "Tamil film release campaign creative", categorySlug: "cinema", width: 972, height: 729 },
 
   // packaging
   { src: "/portfolio/packaging/01.webp", alt: "Tablet product packaging design", categorySlug: "packaging", width: 1628, height: 1511 },
