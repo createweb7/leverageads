@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Building2, Image as ImageIcon, Newspaper, MessageSquare, ArrowUpRight } from "lucide-react";
+import { Building2, Image as ImageIcon, Newspaper, MessageSquare, PlaySquare, ArrowUpRight } from "lucide-react";
 import { createClient } from "@/lib/supabase/server";
 
 export const metadata: Metadata = { title: "Dashboard" };
 
 async function getCounts() {
   const supabase = await createClient();
-  const [clients, portfolio, blog, newEnquiries] = await Promise.all([
+  const [clients, portfolio, adFilms, blog, newEnquiries] = await Promise.all([
     supabase.from("client_logos").select("*", { count: "exact", head: true }),
     supabase.from("portfolio_items").select("*", { count: "exact", head: true }),
+    supabase.from("ad_films").select("*", { count: "exact", head: true }),
     supabase.from("blog_posts").select("*", { count: "exact", head: true }),
     supabase.from("enquiries").select("*", { count: "exact", head: true }).eq("status", "new"),
   ]);
@@ -17,6 +18,7 @@ async function getCounts() {
   return {
     clients: clients.count ?? 0,
     portfolio: portfolio.count ?? 0,
+    adFilms: adFilms.count ?? 0,
     blog: blog.count ?? 0,
     newEnquiries: newEnquiries.count ?? 0,
   };
@@ -39,6 +41,13 @@ export default async function AdminDashboard() {
       count: counts.portfolio,
       icon: ImageIcon,
       accent: "bg-amber-50 text-amber-600",
+    },
+    {
+      href: "/admin/ad-films",
+      label: "Ad Films",
+      count: counts.adFilms,
+      icon: PlaySquare,
+      accent: "bg-purple-50 text-purple-600",
     },
     {
       href: "/admin/blog",

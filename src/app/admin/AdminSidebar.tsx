@@ -5,13 +5,14 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import clsx from "clsx";
-import { LayoutDashboard, Building2, Image as ImageIcon, Newspaper, MessageSquare, Menu, X } from "lucide-react";
+import { LayoutDashboard, Building2, Image as ImageIcon, Newspaper, MessageSquare, PlaySquare, Menu, X } from "lucide-react";
 import { LogoutButton } from "./LogoutButton";
 
 const navItems = [
   { href: "/admin", label: "Dashboard", icon: LayoutDashboard, exact: true },
   { href: "/admin/clients", label: "Client Logos", icon: Building2 },
   { href: "/admin/portfolio", label: "Portfolio", icon: ImageIcon },
+  { href: "/admin/ad-films", label: "Ad Films", icon: PlaySquare },
   { href: "/admin/blog", label: "Blog", icon: Newspaper },
   { href: "/admin/enquiries", label: "Enquiries", icon: MessageSquare },
 ];

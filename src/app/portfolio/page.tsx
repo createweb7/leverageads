@@ -5,6 +5,7 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { CTABand } from "@/components/sections/CTABand";
 import { PortfolioGrid } from "@/components/sections/PortfolioGrid";
 import { getPortfolioItems } from "@/lib/data/portfolio";
+import { getAdFilms } from "@/lib/data/adFilms";
 import { JsonLd } from "@/components/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
 
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
 };
 
 export default async function PortfolioPage() {
-  const items = await getPortfolioItems();
+  const [items, adFilms] = await Promise.all([getPortfolioItems(), getAdFilms()]);
 
   return (
     <>
@@ -45,7 +46,7 @@ export default async function PortfolioPage() {
       <section className="py-14 md:py-16 bg-white">
         <Container>
           <Suspense fallback={null}>
-            <PortfolioGrid items={items} />
+            <PortfolioGrid items={items} adFilms={adFilms} />
           </Suspense>
         </Container>
       </section>
