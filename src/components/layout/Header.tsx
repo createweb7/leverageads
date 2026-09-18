@@ -91,10 +91,10 @@ export function Header() {
       <Container className="flex h-20 items-center justify-between">
         <Link href="/" className="flex items-center shrink-0 z-10" onClick={() => setMobileOpen(false)}>
           <Image
-            src="/brand/logo.png"
+            src="/brand/logo.webp"
             alt="LeverageAds"
-            width={220}
-            height={64}
+            width={288}
+            height={67}
             priority
             className="h-14 w-auto"
           />

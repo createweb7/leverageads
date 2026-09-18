@@ -18,10 +18,10 @@ export function Footer() {
           <div>
             <Link href="/">
               <Image
-                src="/brand/logo.png"
+                src="/brand/logo.webp"
                 alt="LeverageAds"
-                width={200}
-                height={58}
+                width={288}
+                height={67}
                 className="h-13 w-auto brightness-0 invert"
               />
             </Link>

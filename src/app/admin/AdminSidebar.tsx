@@ -32,7 +32,7 @@ export function AdminSidebar({ email }: { email: string }) {
     <>
       <div className="flex h-16 items-center justify-between border-b border-brand-line bg-white px-4 lg:hidden">
         <Link href="/admin" className="flex items-center">
-          <Image src="/brand/logo.png" alt="LeverageAds" width={220} height={64} className="h-8 w-auto" />
+          <Image src="/brand/logo.webp" alt="LeverageAds" width={288} height={67} className="h-8 w-auto" />
         </Link>
         <button
           type="button"
@@ -61,10 +61,10 @@ export function AdminSidebar({ email }: { email: string }) {
         <div className="flex h-16 items-center justify-between border-b border-brand-line px-6 lg:h-20">
           <Link href="/admin" className="flex items-center">
             <Image
-              src="/brand/logo.png"
+              src="/brand/logo.webp"
               alt="LeverageAds"
-              width={220}
-              height={64}
+              width={288}
+              height={67}
               priority
               className="h-9 w-auto"
             />
