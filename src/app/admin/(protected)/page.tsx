@@ -2,17 +2,22 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Building2, Image as ImageIcon, Newspaper, MessageSquare, PlaySquare, ArrowUpRight } from "lucide-react";
 import { createClient } from "@/lib/supabase/server";
+import { createAdminClient } from "@/lib/supabase/admin";
 
 export const metadata: Metadata = { title: "Dashboard" };
 
 async function getCounts() {
   const supabase = await createClient();
+  // enquiries has no public/authenticated select policy (private customer
+  // data, service-role only) — must use the admin client or this silently
+  // returns 0 regardless of actual row count.
+  const adminSupabase = createAdminClient();
   const [clients, portfolio, adFilms, blog, newEnquiries] = await Promise.all([
     supabase.from("client_logos").select("*", { count: "exact", head: true }),
     supabase.from("portfolio_items").select("*", { count: "exact", head: true }),
     supabase.from("ad_films").select("*", { count: "exact", head: true }),
     supabase.from("blog_posts").select("*", { count: "exact", head: true }),
-    supabase.from("enquiries").select("*", { count: "exact", head: true }).eq("status", "new"),
+    adminSupabase.from("enquiries").select("*", { count: "exact", head: true }).eq("status", "new"),
   ]);
 
   return {
