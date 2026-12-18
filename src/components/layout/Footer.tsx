@@ -60,6 +60,14 @@ export function Footer() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link
+                  href="/startup-support"
+                  className="text-[15px] text-white/60 transition-all hover:pl-1.5 hover:text-white"
+                >
+                  Startup Support
+                </Link>
+              </li>
             </ul>
           </div>
 
